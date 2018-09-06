@@ -1,4 +1,4 @@
-This provides instructions for joining the scraped election data with the constituency level shapefile in Tableau. This should allow one to reproduce a graphics similar to the one below.
+Instructions for joining the scraped election data with the constituency level shapefile in Tableau. This should allow one to reproduce a graphics similar to the one below.
 
 ![Kenya Election Results Sample Map](https://user-images.githubusercontent.com/5873344/45162825-e3494d00-b1bc-11e8-83ed-98ba7109142e.png)
 
