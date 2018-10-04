@@ -1,4 +1,6 @@
 # Data
+[Kenya - 2009 Kenya Population and Housing Census (10 Per Cent sample, every 10th household), Population and Housing Census](http://statistics.knbs.or.ke/nada/index.php/catalog/55)
+
 [Kenya Integrated Household Budget Survey](http://statistics.knbs.or.ke/nada/index.php/catalog/KIHBS): Representative down to the county level for most indicators. Key modules: Questionnaire Q1B Household Level Information - Section Q on Shocks
 
 [Kenya Demographic and Health Survey 2014](http://statistics.knbs.or.ke/nada/index.php/catalog/74)
