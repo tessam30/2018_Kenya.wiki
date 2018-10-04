@@ -5,6 +5,10 @@
 ### Politics
 [Kenya 2017 General And Presidential Election Results](https://www.cartercenter.org/resources/pdfs/news/peace_publications/election_reports/kenya-2017-final-election-report.pdf)  
 
+[Triggers and Characteristics of Kenyan Electoral Violence](https://www.csae.ox.ac.uk/materials/papers/2010-12text.pdf): This paper offers quantitative and qualitative evidence on the incidence, impacts and issues that triggered electoral violence.  
+
+
+
 
 
 
