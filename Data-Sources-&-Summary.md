@@ -1,5 +1,5 @@
 # Data
-[Kenya Integrated Household Budget Survey](http://statistics.knbs.or.ke/nada/index.php/catalog/KIHBS):Representative down to the county level for most indicators. Key modules: Questionnaire Q1B Household Level Information - Section Q on Shocks
+[Kenya Integrated Household Budget Survey](http://statistics.knbs.or.ke/nada/index.php/catalog/KIHBS): Representative down to the county level for most indicators. Key modules: Questionnaire Q1B Household Level Information - Section Q on Shocks
 
 [Kenya Demographic and Health Survey 2014](http://statistics.knbs.or.ke/nada/index.php/catalog/74)
 
