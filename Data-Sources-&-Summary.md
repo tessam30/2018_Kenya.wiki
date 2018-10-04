@@ -7,6 +7,12 @@
 
 [Independent Electoral and Boundary Commission Election Results](https://www.iebc.or.ke/election/?Election_Results)
 
+[Ethiopia 2016 Living Standards Measurement Study](http://microdata.worldbank.org/index.php/catalog/2783)
+
+[Uganda 2013/14 National Panel Survey](http://microdata.worldbank.org/index.php/catalog/2663)
+
+
+
 
 
 
