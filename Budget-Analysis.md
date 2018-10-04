@@ -14,3 +14,5 @@ Annual Development Plan
 **[Summary of 2017/18 Budget: Pro Poor Analysis](http://devinit.org/post/a-summary-of-kenyas-budget-201718-from-a-pro-poor-perspective/)**: Kenya’s budget 2017/18 is an opportunity to address the country’s high levels of poverty and inequality.
 
 **[Kenya Revenue Sharing Formula](https://www.crakenya.org/)**: Basis of Revenue Sharing among the Counties for FY 2016/17, 2017/18, 2018/19
+
+**[Kenya Auditor General Report]**(https://www.oagkenya.go.ke/index.php/reports/cat_view/2-reports/11-county-governments/203-county-government-reports-2015-2016/251-west-pokot-county): Promoting Accountability in the Public Sector
