@@ -5,6 +5,8 @@
 
 [Kenya Demographic and Health Survey 2014](http://statistics.knbs.or.ke/nada/index.php/catalog/74)
 
+[Kenya Demographic and Health Survey 2008-09](https://dhsprogram.com/what-we-do/survey/survey-display-300.cfm)
+
 [Kenya Small and Medium Enterprises (MSME) Survey 2016](http://statistics.knbs.or.ke/nada/index.php/catalog/91)
 
 [Independent Electoral and Boundary Commission Election Results](https://www.iebc.or.ke/election/?Election_Results)
