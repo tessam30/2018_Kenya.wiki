@@ -1,15 +1,16 @@
 **[Kenya Understanding County Budgets](https://www.internationalbudget.org/budget-work-by-country/ibps-work-in-countries/kenya/understanding-county-budgets/)**: Kenya county budgets, tools for analyzing them, information about the Kenya county budget process, information about public participation at the county level in Kenya, IBP Kenya’s assessments of county budget transparency, and analysis of specific Kenya county budgets.     
   
-**[Kenya Tracking County Budgets](https://www.internationalbudget.org/budget-work-by-country/ibps-work-in-countries/kenya/understanding-county-budgets/tracking-county-budget-information-kenya/)**:    
+**[Kenya Tracking County Budgets](https://www.internationalbudget.org/budget-work-by-country/ibps-work-in-countries/kenya/understanding-county-budgets/tracking-county-budget-information-kenya/)**: KENYA: HOW MUCH BUDGET INFORMATION ARE COUNTIES PUBLISHING ONLINE?    
 
-**[Kenya County Annual Development Plan](https://www.internationalbudget.org/wp-content/uploads/how-to-read-and-use-kenya-county-annual-development-plan-ibp-2018.pdf)**:  
+**[Kenya County Annual Development Plan](https://www.internationalbudget.org/wp-content/uploads/how-to-read-and-use-kenya-county-annual-development-plan-ibp-2018.pdf)**: Kenya: 7 Key Questions About Your County
+Annual Development Plan    
 
-**[Open Budget Portal](http://obtables.worldbank.org/boost_kenya/)**:  
+**[Open Budget Portal](http://obtables.worldbank.org/boost_kenya/)**: Kenya Open Budget Portal Database  
 
-[Kenya Budget Calendar](https://openinstitute.com/the-kenya-budget-calendar/)
+**[Kenya Budget Calendar](https://openinstitute.com/the-kenya-budget-calendar/)**: This budget map outlines key dates in Kenya’s National and County budget cycles from formulation to audit/oversight stages. In addition, it shows various budget documents that should be made available throughout the cycle.
 
-[National and County Health Budget Analysis](http://www.healthpolicyplus.com/ns/pubs/6138-6239_FINALNationalandCountyHealthBudgetAnalysis.pdf)
+**[National and County Health Budget Analysis](http://www.healthpolicyplus.com/ns/pubs/6138-6239_FINALNationalandCountyHealthBudgetAnalysis.pdf)**: Ministry of Health Summary of 2016/17 Budget
 
-[Summary of 2017/18 Budget: Pro Poor Analysis](http://devinit.org/post/a-summary-of-kenyas-budget-201718-from-a-pro-poor-perspective/)
+**[Summary of 2017/18 Budget: Pro Poor Analysis](http://devinit.org/post/a-summary-of-kenyas-budget-201718-from-a-pro-poor-perspective/)**: Kenya’s budget 2017/18 is an opportunity to address the country’s high levels of poverty and inequality.
 
-[Kenya Revenue Sharing Formula](https://www.crakenya.org/)
+**[Kenya Revenue Sharing Formula](https://www.crakenya.org/)**: Basis of Revenue Sharing among the Counties for FY 2016/17, 2017/18, 2018/19
