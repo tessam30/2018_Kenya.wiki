@@ -17,4 +17,4 @@ Annual Development Plan
 
 **[Kenya Auditor General Report](https://www.oagkenya.go.ke/index.php/reports/cat_view/2-reports/11-county-governments/203-county-government-reports-2015-2016/251-west-pokot-county)**: Promoting Accountability in the Public Sector
 
-[County Integrated Development Plans](http://cog.go.ke/about-us/20-the-council-of-governors/484-county-integrated-development-plans): A County Integrated Development Plan is a super plan for the counties that gives an overall framework for development. It aims to co-ordinate the work of both levels of the government in a coherent plan to improve the quality of life for all the people and contribute towards devolution.  
+**[County Integrated Development Plans](http://cog.go.ke/about-us/20-the-council-of-governors/484-county-integrated-development-plans)**: A County Integrated Development Plan is a super plan for the counties that gives an overall framework for development. It aims to co-ordinate the work of both levels of the government in a coherent plan to improve the quality of life for all the people and contribute towards devolution.  
