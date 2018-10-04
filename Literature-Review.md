@@ -7,6 +7,10 @@
 
 [Triggers and Characteristics of Kenyan Electoral Violence](https://www.csae.ox.ac.uk/materials/papers/2010-12text.pdf): This paper offers quantitative and qualitative evidence on the incidence, impacts and issues that triggered electoral violence.  
 
+[Civic Education and Democratic Backsliding in the Wake of Kenya’s Post-2007 Election Violence](https://pdfs.semanticscholar.org/7371/35c3b848a3c521404388c791dce4b557700f.pdf): This article examines two unexplored questions concerning the impact of civic education programs in emerging democracies: (1) whether such programs have longer-terms effects and (2) whether civic education can be effective under conditions of democratic ‘‘backsliding.’’
+
+
+
 
 
 
