@@ -15,7 +15,7 @@
 [Civic Education and Democratic Backsliding in the Wake of Kenya’s Post-2007 Election Violence](https://pdfs.semanticscholar.org/7371/35c3b848a3c521404388c791dce4b557700f.pdf): This article examines two unexplored questions concerning the impact of civic education programs in emerging democracies: (1) whether such programs have longer-terms effects and (2) whether civic education can be effective under conditions of democratic ‘‘backsliding.’’
 
 ### Shocks and Related
-[Shock RTF file](https://github.com/tessam30/2018_Kenya/blob/master/Kenya_shocks.rtf)
+[Shocks RTF file](https://github.com/tessam30/2018_Kenya/blob/master/Kenya_shocks.rtf)
 Round 1 of a Kenya Shock bibliography. More anon...
 
 
