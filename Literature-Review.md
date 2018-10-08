@@ -17,8 +17,8 @@
 ### Shocks and Related
 [Shocks DOC](https://github.com/tessam30/2018_Kenya/blob/master/Biblio2.docx)
 
-
-
+Round 1 Web of Science search on terms "household* shocks" yielded +2200 references. Culled to 142 relevant refs, of which 17 related to Kenya. 
+Round 2 WoS search on terms "Kenya* shocks" yielded an additional 11 references. 
 
 
 
