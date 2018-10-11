@@ -9,3 +9,5 @@
 
 [2013 PDF results](https://www.iebc.or.ke/uploads/resources/EIqEo3LuiB.pdf)
 
+[2017 Swing Analysis](https://www.africaresearchinstitute.org/newsite/blog/kenyas-2017-elections-preliminary-results-analysis-county/)
+
