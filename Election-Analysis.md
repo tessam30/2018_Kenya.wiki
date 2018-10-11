@@ -7,3 +7,5 @@
 
 [Kenya Election](https://github.com/mikelmaron/kenya-election-data)
 
+[2013 PDF results](https://www.iebc.or.ke/uploads/resources/EIqEo3LuiB.pdf)
+
