@@ -14,3 +14,5 @@
 [2017 Analysis](http://kenyaelectiondatabase.co.ke/?page_id=9): not sure of the quality
 
 [Ethnicity and Voting Patterns](http://mcimaps.com/kenyas-presidential-results-were-fair-but-its-ethnic-divide-is-concerning/): Blog showing county level analysis of voting patterns and major ethnic groups.
+
+[Georeferencing Ethnic Groups](https://worldmap.harvard.edu/data/geonode:GREG_0vV)
