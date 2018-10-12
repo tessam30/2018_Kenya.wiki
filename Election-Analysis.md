@@ -12,3 +12,5 @@
 [2017 Swing Analysis](https://www.africaresearchinstitute.org/newsite/blog/kenyas-2017-elections-preliminary-results-analysis-county/)
 
 [2017 Analysis](http://kenyaelectiondatabase.co.ke/?page_id=9): not sure of the quality
+
+[Ethnicity and Voting Patterns](http://mcimaps.com/kenyas-presidential-results-were-fair-but-its-ethnic-divide-is-concerning/): Blog showing county level analysis of voting patterns and major ethnic groups.
