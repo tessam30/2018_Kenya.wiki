@@ -11,3 +11,4 @@
 
 [2017 Swing Analysis](https://www.africaresearchinstitute.org/newsite/blog/kenyas-2017-elections-preliminary-results-analysis-county/)
 
+[2017 Analysis](http://kenyaelectiondatabase.co.ke/?page_id=9): not sure of the quality
