@@ -3,7 +3,7 @@
 
 [Kenya Integrated Household Budget Survey](http://statistics.knbs.or.ke/nada/index.php/catalog/KIHBS): Representative down to the county level for most indicators. Key modules: Questionnaire Q1B Household Level Information - Section Q on Shocks
 
-[Kenya Demographic and Health Survey 2014](http://statistics.knbs.or.ke/nada/index.php/catalog/74)
+[Kenya Demographic and Health Survey 2014](http://statistics.knbs.or.ke/nada/index.php/catalog/74): Standard DHS for Kenya
 
 [Kenya Demographic and Health Survey 2008-09](https://dhsprogram.com/what-we-do/survey/survey-display-300.cfm)
 
