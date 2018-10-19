@@ -3,6 +3,8 @@
 
 [Github Repo 2013 Election](https://github.com/mysociety/pombola/tree/master/pombola/kenya)
 
+[Short write up comparing County-level results](https://medium.com/@DataSciencing/kenya-votes-543311f517c9)
+
 [2013 Election Results Github](https://github.com/mikelmaron/kenya-election-data/tree/master/output)
 
 [Kenya Election](https://github.com/mikelmaron/kenya-election-data)
