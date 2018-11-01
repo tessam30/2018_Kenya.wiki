@@ -1,9 +1,9 @@
-# ## **County-Constituency Crosswalk**
+#**County-Constituency Crosswalk**
 Official project crosswalks are in a Google Sheet. These are all the spellings and alternative names I have found. If you come across additional names, please let me know so we can update the sheet appropriately.
 https://docs.google.com/spreadsheets/d/12gOhFZiJDylthVwjBL2cHV34GhCzdJYxWCDmH8OX-Jc/edit#gid=0
 
 
-# ## **Obtained data:**
+#**Obtained data:**
 | **#** | **Data** | **Filename** | **Type** | **Data Location** <br> *Starts in Google Drive > 2018_Kenya > 7.0 - Data* | **Source** | **Notes** |
 |----|--------------------------------------|---------------------------------------------|-----------|----------------------------------------------------------------------------------------|--------------------------|-------|
 | 1 | Admin 0 (2018) | ken_admbnda_adm0_iebc_20180607.shp | Shapefile | > From_HDX <br> &nbsp; &nbsp; > ken_admbnda_adm0_iebc_20180607 | HDX | Includes Ilemi Triangle as Kenya |
