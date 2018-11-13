@@ -75,3 +75,6 @@
 |conflict  |violence    |          863|  385|  133|  126|  219|
 |other     |demographic |          696|  441|  119|   50|   86|
 |health    |health      |          184|   90|   30|   22|   42|
+
+### Frequency of shocks
+![Frequency of shocks](https://user-images.githubusercontent.com/5873344/48436319-656d6900-e74c-11e8-82c6-f375329523c8.png)
