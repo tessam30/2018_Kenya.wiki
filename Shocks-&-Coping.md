@@ -80,3 +80,5 @@
 ![Frequency of shocks](https://user-images.githubusercontent.com/5873344/48436319-656d6900-e74c-11e8-82c6-f375329523c8.png)
 
 ![Shocks disaggregated by County](https://user-images.githubusercontent.com/5873344/48437286-e7f72800-e74e-11e8-9c41-4a2de793e5e3.png)
+
+![How correlated are the shocks?](https://user-images.githubusercontent.com/5873344/48443836-5395c100-e760-11e8-992f-8943c7d8c244.png)
