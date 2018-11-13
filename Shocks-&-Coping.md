@@ -59,20 +59,19 @@
 | other       | other     | 127  | other                                        | 79        |
 
 ### Summary version
-| shock     | shock_alt   | n    |
-|-----------|-------------|------|
-| ag        | ag          | 3070 |
-| ag        | livestock   | 4846 |
-| conflict  | conflict    | 1131 |
-| conflict  | violence    | 863  |
-| financial | financial   | 2971 |
-| hazard    | hazard      | 5312 |
-| hazard    | water_short | 1924 |
-| health    | demographic | 4398 |
-| health    | health      | 184  |
-| other     | demographic | 696  |
-| other     | other       | 2254 |
-| price     | crop_price  | 1657 |
-| price     | food_price  | 4782 |
-| price     | input_price | 1625 |
-
+|shock     |shock_alt   | total_shocks|    1|    2|    3| NA  |
+|:---------|:-----------|------------:|----:|----:|----:|----:|
+|hazard    |hazard      |         5312| 2371| 1514|  775|  652|
+|ag        |livestock   |         4846| 1810| 1430|  673|  933|
+|price     |food_price  |         4782| 1219| 1298| 1123| 1142|
+|health    |demographic |         4398| 2870|  647|  354|  527|
+|ag        |ag          |         3070|  884|  738|  483|  965|
+|financial |financial   |         2971| 1165|  709|  384|  713|
+|other     |other       |         2254| 1338|  557|  209|  150|
+|hazard    |water_short |         1924|  395|  430|  402|  697|
+|price     |crop_price  |         1657|  290|  302|  231|  834|
+|price     |input_price |         1625|  111|  237|  314|  963|
+|conflict  |conflict    |         1131|  482|  281|  158|  210|
+|conflict  |violence    |          863|  385|  133|  126|  219|
+|other     |demographic |          696|  441|  119|   50|   86|
+|health    |health      |          184|   90|   30|   22|   42|
