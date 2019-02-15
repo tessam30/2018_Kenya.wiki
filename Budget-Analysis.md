@@ -25,5 +25,7 @@ Annual Development Plan
 *** Known errors in Budget data
 logged in script files for now.  
 TODO: update here.
+* Kisumu budget line items are wrong in nearly every column for 2017/18. Page 120 pdf (141 w/ reader).
+
 
 
