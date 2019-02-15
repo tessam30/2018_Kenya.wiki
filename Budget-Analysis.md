@@ -26,6 +26,9 @@ Annual Development Plan
 logged in script files for now.  
 TODO: update here.
 * Kisumu budget line items are wrong in nearly every column for 2017/18. Page 120 pdf (141 w/ reader).
+* Machakos has some abnormal values base on historical reporting for the 2017/18 data.  Public Service Board seems odd given historical numbers. Page 151 pdf (172 w/ reader).  
+
+
 
 
 
