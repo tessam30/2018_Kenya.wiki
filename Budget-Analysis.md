@@ -22,13 +22,35 @@ Annual Development Plan
 **[County Integrated Development Plans](http://cog.go.ke/about-us/20-the-council-of-governors/484-county-integrated-development-plans)**: A County Integrated Development Plan is a super plan for the counties that gives an overall framework for development. It aims to co-ordinate the work of both levels of the government in a coherent plan to improve the quality of life for all the people and contribute towards devolution.  
 
 ---  
-*** Known errors in Budget data
+### Known Errors in Budget Data . 
 logged in script files for now.  
 TODO: update here.
+
+
+
+
 * Kisumu budget line items are wrong in nearly every column for 2017/18. Page 120 pdf (141 w/ reader).
-* Machakos has some abnormal values base on historical reporting for the 2017/18 data.  Public Service Board seems odd given historical numbers. Page 151 pdf (172 w/ reader).  
+* Machakos has some abnormal values base on historical reporting for the 2017/18 data.  Public Service Board seems odd given historical numbers. Page 151 pdf (172 w/ reader).
 
+| CID| budget_year|County          |Budget_title                             |budget_type                                  |Notes                                                     |
+|---:|-----------:|:---------------|:----------------------------------------|:--------------------------------------------|:---------------------------------------------------------|
+|   3|        2016|Kilifi          |Total                                    |Total                                        |0                                                         |
+|  13|        2016|Tharaka Nithi   |Economic Growth, Commerce or Tourism     |Trade, Industry and Cooperative Development  |1 absorption rate wrong                                   |
+|  16|        2017|Machakos        |Public Service Boards and Public Service |Public Service, Labour and ICT               |Exp Rec seems quite high                                  |
+|  20|        2017|Kirinyaga       |Transport and Infrastructure             |Transport and Infrastructure               |Exq Dev 5189 to 518.9                                     |
+|  20|        2017|Kirinyaga       |Total                                    |TOTAL                                        |Exq Rec 38726 to 3872.6                                   |
+|  27|        2016|Uasin Gishu     |Health                                   |Health Services                              |ASBA Dev changed to be 193 instead of 19.3                |
+|  27|        2017|Uasin Gishu     |Health                                   |Health Services                              |Exq Rec is off by a decimal place                         |
+|  28|        2014|Elgeyo Marakwet |Public Service Boards and Public Service |ICT and Public Service                       |absorption rate looks off                                 |
+|  29|        2017|Nandi           |Education, Sports or Arts                |Education Research and Vocational Training | 1 absorption rate wrong |
+|  42|        2017|Kisumu          |Treasury, Finance or Administration      |City of Kisumu                               |dev exp change from 708 to 70.8; ASBA also deflated by 10 |
+|  42|        2017|Kisumu          |Treasury, Finance or Administration      |Finance and Planning                         |ASBA changed from 6570 to 657                             |
+|  42|        2017|Kisumu          |Education, Sports or Arts                |Education,  Youth,  Gender, Culture &Sports |ASBA changed from 3545 to 354.5                           |
+|  42|        2017|Kisumu          |Agriculture                              |Agriculture,   Livestock   & Fisheries      |Exp data changed from 517 to  51.13|
+|  42|        2017|Kisumu          |Total                                    |TOTAL                                        |Expenditure totals are incorrect                          |
+|  43|        2015|Homa Bay        |Treasury, Finance or Administration      |Finance & Economic Planning                  |1 - absorption rate likely wrong                               |
 
+* There are also many instances where commas were misplaced
 
 
 
