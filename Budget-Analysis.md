@@ -22,12 +22,10 @@ Annual Development Plan
 **[County Integrated Development Plans](http://cog.go.ke/about-us/20-the-council-of-governors/484-county-integrated-development-plans)**: A County Integrated Development Plan is a super plan for the counties that gives an overall framework for development. It aims to co-ordinate the work of both levels of the government in a coherent plan to improve the quality of life for all the people and contribute towards devolution.  
 
 ---  
-### Potential Errors in Budget Data . 
+### Potential Errors in Budget Data   
 *Disclaimer: The findings, interpretation, and conclusions expressed herein are those of the authors and do not necessarily reflect the views of United States Agency for International Development or the United States Government. All errors remain our own.*  
 
-* Kisumu budget line items are wrong in nearly every column for 2017/18. Page 120 pdf (141 w/ reader).
-* Machakos has some abnormal values base on historical reporting for the 2017/18 data.  Public Service Board seems odd given historical numbers. Page 151 pdf (172 w/ reader).
-
+#### GeoCenter Scraped Budget Data Error Summary 
 | CID| budget_year|County          |Budget_title                             |budget_type                                  |Notes                                                     |
 |---:|-----------:|:---------------|:----------------------------------------|:--------------------------------------------|:---------------------------------------------------------|
 |   3|        2016|Kilifi          |Total                                    |Total                                        |0                                                         |
@@ -46,6 +44,8 @@ Annual Development Plan
 |  42|        2017|Kisumu          |Total                                    |TOTAL                                        |Expenditure totals are incorrect                          |
 |  43|        2015|Homa Bay        |Treasury, Finance or Administration      |Finance & Economic Planning                  |1 - absorption rate likely wrong                               |
 
+* Kisumu budget line items are wrong in nearly every column for 2017/18. Page 120 pdf (141 w/ reader).
+* Machakos has some abnormal values base on historical reporting for the 2017/18 data.  Public Service Board seems odd given historical numbers. Page 151 pdf (172 w/ reader).
 * There are also many instances where commas were misplaced
 * Homa Bay 2015 Econ Growth (3) really was 18.34
 * Machakos jumps to nearly 2 in 2016 for Transport and Infrastructure (4)
@@ -55,6 +55,7 @@ Annual Development Plan
 * Kisumu Agriculture shoots up in 2017 (9) to nearly 4 --> see table Table 3.51 in the 2017/18 report pp 141/120
 * Embu in 2016 is odd at over 60; Table Table 3.18 was scraped incorrectly in 2016/17. Need to verify everything
 
+#### GeoCenter Calculations Compared to Budget PDF Totals 
 | CID | budget_year | `Exp Dev` | County          | total_exp_dev | diff  |
 |-----|-------------|-----------|-----------------|---------------|-------|
 | 20  | 2017        | 722       | Kirinyaga       | 752           | -30   |
@@ -66,4 +67,5 @@ Annual Development Plan
 | 11  | 2017        | 1138      | Isiolo          | 1009          | 129   |
 | 8   | 2015        | 3534      | Wajir           | 2566          | 968   |
 
-
+* Kisumu in 2017 should be 70.8 for City of Kisumu Development Expenditures - still off even after this
+* Tana River in 2017/18 is off due to a special program
