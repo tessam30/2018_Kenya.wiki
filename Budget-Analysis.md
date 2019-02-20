@@ -22,12 +22,8 @@ Annual Development Plan
 **[County Integrated Development Plans](http://cog.go.ke/about-us/20-the-council-of-governors/484-county-integrated-development-plans)**: A County Integrated Development Plan is a super plan for the counties that gives an overall framework for development. It aims to co-ordinate the work of both levels of the government in a coherent plan to improve the quality of life for all the people and contribute towards devolution.  
 
 ---  
-### Known Errors in Budget Data . 
-logged in script files for now.  
-TODO: update here.
-
-
-
+### Potential Errors in Budget Data . 
+*Disclaimer: The findings, interpretation, and conclusions expressed herein are those of the authors and do not necessarily reflect the views of United States Agency for International Development or the United States Government. All errors remain our own.*  
 
 * Kisumu budget line items are wrong in nearly every column for 2017/18. Page 120 pdf (141 w/ reader).
 * Machakos has some abnormal values base on historical reporting for the 2017/18 data.  Public Service Board seems odd given historical numbers. Page 151 pdf (172 w/ reader).
@@ -59,7 +55,15 @@ TODO: update here.
 * Kisumu Agriculture shoots up in 2017 (9) to nearly 4 --> see table Table 3.51 in the 2017/18 report pp 141/120
 * Embu in 2016 is odd at over 60; Table Table 3.18 was scraped incorrectly in 2016/17. Need to verify everything
 
-| CID | Budget_year | County| Total Development Expenditures Difference |
-|---:|-----------:|:---------------|:----------------------------------------|
+| CID | budget_year | `Exp Dev` | County          | total_exp_dev | diff  |
+|-----|-------------|-----------|-----------------|---------------|-------|
+| 20  | 2017        | 722       | Kirinyaga       | 752           | -30   |
+| 42  | 2017        | 669       | Kisumu          | 688           | -18.8 |
+| 46  | 2017        | 528       | Nyamira         | 529           | -1.14 |
+| 21  | 2017        | 2199      | Murang'a        | 2196          | 3.1   |
+| 28  | 2015        | 654       | Elgeyo Marakwet | 649           | 5.19  |
+| 4   | 2017        | 919       | Tana Rier       | 878           | 40.4  |
+| 11  | 2017        | 1138      | Isiolo          | 1009          | 129   |
+| 8   | 2015        | 3534      | Wajir           | 2566          | 968   |
 
 
