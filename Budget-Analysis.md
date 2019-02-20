@@ -28,7 +28,6 @@ Annual Development Plan
 #### GeoCenter Scraped Budget Data Error Summary 
 | CID| budget_year|County          |Budget_title                             |budget_type                                  |Notes                                                     |
 |---:|-----------:|:---------------|:----------------------------------------|:--------------------------------------------|:---------------------------------------------------------|
-|   3|        2016|Kilifi          |Total                                    |Total                                        |0                                                         |
 |  13|        2016|Tharaka Nithi   |Economic Growth, Commerce or Tourism     |Trade, Industry and Cooperative Development  |1 absorption rate wrong                                   |
 |  16|        2017|Machakos        |Public Service Boards and Public Service |Public Service, Labour and ICT               |Exp Rec seems quite high                                  |
 |  20|        2017|Kirinyaga       |Transport and Infrastructure             |Transport and Infrastructure               |Exq Dev 5189 to 518.9                                     |
