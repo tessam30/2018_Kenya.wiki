@@ -51,6 +51,15 @@ TODO: update here.
 |  43|        2015|Homa Bay        |Treasury, Finance or Administration      |Finance & Economic Planning                  |1 - absorption rate likely wrong                               |
 
 * There are also many instances where commas were misplaced
+* Homa Bay 2015 Econ Growth (3) really was 18.34
+* Machakos jumps to nearly 2 in 2016 for Transport and Infrastructure (4)
+* Tana River is very high in 2015 for Econ Growth (5); Tharaki Nithi also worth checking out
+* Kisumu and Nandi are high for Education in 2016, and 2017 respectively
+* Uasin Gishu shoots up in 2016 for Health (7); Should the 19.3 really be 193? ~ Numbers match if yes.
+* Kisumu Agriculture shoots up in 2017 (9) to nearly 4 --> see table Table 3.51 in the 2017/18 report pp 141/120
+* Embu in 2016 is odd at over 60; Table Table 3.18 was scraped incorrectly in 2016/17. Need to verify everything
 
+| CID | Budget_year | County| Total Development Expenditures Difference |
+|---:|-----------:|:---------------|:----------------------------------------|
 
 
