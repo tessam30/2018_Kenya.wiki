@@ -46,7 +46,7 @@ Annual Development Plan
 * Kisumu budget line items are wrong in nearly every column for 2017/18. Page 120 pdf (141 w/ reader).
 * Machakos has some abnormal values base on historical reporting for the 2017/18 data.  Public Service Board seems odd given historical numbers. Page 151 pdf (172 w/ reader).
 * There are also many instances where commas were misplaced
-* Homa Bay 2015 Econ Growth (3) really was 18.34
+* Homa Bay 2015 Econ Growth (3) categories were off for nearly all development expenditures. Fixed in version two of data.
 * Machakos jumps to nearly 2 in 2016 for Transport and Infrastructure (4)
 * Tana River is very high in 2015 for Econ Growth (5); Tharaki Nithi also worth checking out
 * Kisumu and Nandi are high for Education in 2016, and 2017 respectively
